@@ -1,5 +1,6 @@
 package net.azeal.testmod;
 
+import net.azeal.testmod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -18,6 +19,8 @@ public class TestMod implements ModInitializer {
 		// This code runs as soon as Minecraft is in a mod-load-ready state.
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
+
+		ModItems.registerModItems();
 
 		LOGGER.info("Test mod should have loaded...?");
 	}
